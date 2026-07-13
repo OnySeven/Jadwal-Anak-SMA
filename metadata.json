@@ -1,0 +1,6 @@
+{
+  "name": "Smart Student Planner SMA",
+  "description": "Interactive mobile high-fidelity simulator and full-stack technical hub for SMA student productivity, schedules, tasks, grades, and academic tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
